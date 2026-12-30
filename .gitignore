@@ -1,0 +1,17 @@
+# Build output (created by Maven / VS Code, not source code)
+target/
+bin/
+out/
+*.class
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# System files
+.DS_Store
+Thumbs.db
